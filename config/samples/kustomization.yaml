@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- slo_v1_serviceslo.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples
